@@ -1,4 +1,164 @@
 {
+  "012c6b213923ec0b9f928317640b3d87d33c2a45f8dea3f5e29baa53c982447a": {
+    "symbol": "EURAUD",
+    "timeframe": "M5",
+    "direction": "BUY",
+    "sent_at": "2026-12-08T22:35:08.265404+00:00",
+    "final_time": "2026-12-08 22:15:00+00:00",
+    "trigger_time": "2026-12-08 22:15:00+00:00"
+  },
+  "f67beab169a4945c2f1b74888b07d14bd2c3709644cde2fa0c4555a6b254f5dd": {
+    "symbol": "GBPJPY",
+    "timeframe": "M15",
+    "direction": "BUY",
+    "sent_at": "2026-12-08T22:35:08.265404+00:00",
+    "final_time": "2026-12-08 22:00:00+00:00",
+    "trigger_time": "2026-12-08 22:00:00+00:00"
+  },
+  "546280ef57e43f70b18f11e5c810af44240851543f288ef845612bc239938f92": {
+    "symbol": "GBPCAD",
+    "timeframe": "M5",
+    "direction": "BUY",
+    "sent_at": "2026-12-08T22:35:08.265404+00:00",
+    "final_time": "2026-12-08 21:55:00+00:00",
+    "trigger_time": "2026-12-08 21:55:00+00:00"
+  },
+  "98fd46a78579f38fc29d1fb94d074aaf3269cb48d9725f9405136ce0b1882e81": {
+    "symbol": "GBPCHF",
+    "timeframe": "M15",
+    "direction": "BUY",
+    "sent_at": "2026-12-08T22:35:08.265404+00:00",
+    "final_time": "2026-12-08 21:45:00+00:00",
+    "trigger_time": "2026-12-08 21:45:00+00:00"
+  },
+  "aa629349376a6dfb514c4bdefac8e6092113700ecbe03eabc3dae8b11da1e76b": {
+    "symbol": "GBPNZD",
+    "timeframe": "M5",
+    "direction": "SELL",
+    "sent_at": "2026-12-08T22:35:08.265404+00:00",
+    "final_time": "2026-12-08 21:40:00+00:00",
+    "trigger_time": "2026-12-08 21:40:00+00:00"
+  },
+  "dff14950a3f9661b70cef6b386209a270bf0964c96d18b29c512f07b152b66b3": {
+    "symbol": "EURNZD",
+    "timeframe": "M5",
+    "direction": "SELL",
+    "sent_at": "2026-12-08T22:35:08.265404+00:00",
+    "final_time": "2026-12-08 21:00:00+00:00",
+    "trigger_time": "2026-12-08 21:00:00+00:00"
+  },
+  "77f2321f1d77c184c160968578bdc4f984c5fbe15f2503e48f71ff456f1f9fee": {
+    "symbol": "AUDCAD",
+    "timeframe": "M5",
+    "direction": "BUY",
+    "sent_at": "2026-12-08T22:35:08.265404+00:00",
+    "final_time": "2026-12-08 21:00:00+00:00",
+    "trigger_time": "2026-12-08 21:00:00+00:00"
+  },
+  "86fa30c047ea325870abee0234e73e15b82f3cb2cde16425698d6be7de290694": {
+    "symbol": "NZDJPY",
+    "timeframe": "M15",
+    "direction": "BUY",
+    "sent_at": "2026-12-08T22:35:08.265404+00:00",
+    "final_time": "2026-12-08 21:00:00+00:00",
+    "trigger_time": "2026-12-08 21:00:00+00:00"
+  },
+  "0bfbc50c5ddaa597bd0023689524981319d20cab9f40ce5cf27a61d2d914f2e2": {
+    "symbol": "USDCAD",
+    "timeframe": "M5",
+    "direction": "SELL",
+    "sent_at": "2026-12-08T22:35:08.265404+00:00",
+    "final_time": "2026-12-08 20:55:00+00:00",
+    "trigger_time": "2026-12-08 20:55:00+00:00"
+  },
+  "24837d778e2ab6b0b5a0d0535a663915e92c6ec9131fffbac90673bb4c43a147": {
+    "symbol": "AUDUSD",
+    "timeframe": "M5",
+    "direction": "BUY",
+    "sent_at": "2026-12-08T22:35:08.265404+00:00",
+    "final_time": "2026-12-08 20:50:00+00:00",
+    "trigger_time": "2026-12-08 20:50:00+00:00"
+  },
+  "904de0fa47aaadb397b66f1cec4c38c2a94399a4794cb6e2c8a287d13a15aac6": {
+    "symbol": "AUDJPY",
+    "timeframe": "M5",
+    "direction": "BUY",
+    "sent_at": "2026-12-08T22:35:08.265404+00:00",
+    "final_time": "2026-12-08 20:45:00+00:00",
+    "trigger_time": "2026-12-08 20:45:00+00:00"
+  },
+  "336ff0fe7b531cb5258e65ef735ebb80601bd6c96b94059837bdf649b1465138": {
+    "symbol": "GBPAUD",
+    "timeframe": "M5",
+    "direction": "SELL",
+    "sent_at": "2026-12-08T22:35:08.265404+00:00",
+    "final_time": "2026-12-08 20:30:00+00:00",
+    "trigger_time": "2026-12-08 20:30:00+00:00"
+  },
+  "c031ada011b72b4477d648b6848d224f001bc8a6c38b862264c3d3f6e6ca1770": {
+    "symbol": "EURJPY",
+    "timeframe": "M5",
+    "direction": "BUY",
+    "sent_at": "2026-12-08T22:35:08.265404+00:00",
+    "final_time": "2026-12-08 18:25:00+00:00",
+    "trigger_time": "2026-12-08 18:25:00+00:00"
+  },
+  "cadabdfcb17f04713fb31a701593216e69491e778cd10526164b1fd893a85413": {
+    "symbol": "EURCHF",
+    "timeframe": "M5",
+    "direction": "BUY",
+    "sent_at": "2026-12-08T22:35:08.265404+00:00",
+    "final_time": "2026-12-08 18:20:00+00:00",
+    "trigger_time": "2026-12-08 18:20:00+00:00"
+  },
+  "a3cc8d00fd22583be459e4ec35ae5e1d8edde75ea646df0ac2289476258ec666": {
+    "symbol": "EURCAD",
+    "timeframe": "M5",
+    "direction": "BUY",
+    "sent_at": "2026-12-08T22:35:08.265404+00:00",
+    "final_time": "2026-12-08 16:15:00+00:00",
+    "trigger_time": "2026-12-08 16:15:00+00:00"
+  },
+  "383e22462582350b68003fb8994fadac2ae327c1cfc6e5d0ed95938efa2288ef": {
+    "symbol": "AUDNZD",
+    "timeframe": "M5",
+    "direction": "SELL",
+    "sent_at": "2026-12-08T22:35:08.265404+00:00",
+    "final_time": "2026-12-08 15:00:00+00:00",
+    "trigger_time": "2026-12-08 15:00:00+00:00"
+  },
+  "5ae588d2095c3d38c2e1fc2a323f46f68513ce36d8315a72e068141923671a2c": {
+    "symbol": "NZDUSD",
+    "timeframe": "M5",
+    "direction": "BUY",
+    "sent_at": "2026-12-08T22:35:08.265404+00:00",
+    "final_time": "2026-12-08 14:55:00+00:00",
+    "trigger_time": "2026-12-08 14:55:00+00:00"
+  },
+  "72e0e938896436e9ce023af10959256c8bc3434b4b64915265aec5ce06895426": {
+    "symbol": "USDJPY",
+    "timeframe": "M15",
+    "direction": "BUY",
+    "sent_at": "2026-12-08T22:35:08.265404+00:00",
+    "final_time": "2026-12-08 14:15:00+00:00",
+    "trigger_time": "2026-12-08 14:15:00+00:00"
+  },
+  "a3ea0e5e1c94fa865da7f25d2b8d24adfeff697f1a4374de46d4b82b886b82fb": {
+    "symbol": "USDCHF",
+    "timeframe": "M15",
+    "direction": "BUY",
+    "sent_at": "2026-12-08T22:35:08.265404+00:00",
+    "final_time": "2026-12-08 14:00:00+00:00",
+    "trigger_time": "2026-12-08 14:00:00+00:00"
+  },
+  "4a789e4d57c02b929508a5f6156a0c1dbba876dcf36a399aa6b8bc6fdd8cf799": {
+    "symbol": "EURGBP",
+    "timeframe": "M5",
+    "direction": "SELL",
+    "sent_at": "2026-12-08T22:35:08.265404+00:00",
+    "final_time": "2026-12-08 11:25:00+00:00",
+    "trigger_time": "2026-12-08 11:25:00+00:00"
+  },
   "a2e8d5c3e851eee1b039256411ed0403c8851040df2d646d75971167423548d5": {
     "symbol": "GBPNZD",
     "timeframe": "M5",
@@ -3838,165 +3998,5 @@
     "sent_at": "2026-11-19T18:04:28.754049+00:00",
     "final_time": "2026-11-19 16:00:00+00:00",
     "trigger_time": "2026-11-19 16:00:00+00:00"
-  },
-  "e91c70bfc45a82227fe4399f93a9525b9369ed20a6ee90aa0b8bec6cb479616e": {
-    "symbol": "USDJPY",
-    "timeframe": "M5",
-    "direction": "SELL",
-    "sent_at": "2026-11-19T18:04:28.754049+00:00",
-    "final_time": "2026-11-19 15:05:00+00:00",
-    "trigger_time": "2026-11-19 15:05:00+00:00"
-  },
-  "5c8bd9fe1ee7ee7bdce731962752a5fadc87430be7a37899feb858a6dbb4ae20": {
-    "symbol": "USDCAD",
-    "timeframe": "M15",
-    "direction": "SELL",
-    "sent_at": "2026-11-19T18:04:28.754049+00:00",
-    "final_time": "2026-11-19 14:30:00+00:00",
-    "trigger_time": "2026-11-19 14:30:00+00:00"
-  },
-  "be52ed1e23e2ff6cd67463da2972b0cd34e5a8590ec7715be2e54bfadf361031": {
-    "symbol": "EURAUD",
-    "timeframe": "M15",
-    "direction": "SELL",
-    "sent_at": "2026-11-19T18:04:28.754049+00:00",
-    "final_time": "2026-11-19 14:30:00+00:00",
-    "trigger_time": "2026-11-19 14:30:00+00:00"
-  },
-  "c68cdeebb03119f652c4faaef6782be47d9ac2e0269e32324f364a3a9bb7a305": {
-    "symbol": "NZDUSD",
-    "timeframe": "M15",
-    "direction": "BUY",
-    "sent_at": "2026-11-19T18:04:28.754049+00:00",
-    "final_time": "2026-11-19 14:15:00+00:00",
-    "trigger_time": "2026-11-19 14:15:00+00:00"
-  },
-  "d8da690016038349879f63a1854e0d72df764c5dc5a556cb1595a7f04221df86": {
-    "symbol": "GBPNZD",
-    "timeframe": "M5",
-    "direction": "SELL",
-    "sent_at": "2026-11-19T18:04:28.754049+00:00",
-    "final_time": "2026-11-19 13:55:00+00:00",
-    "trigger_time": "2026-11-19 13:55:00+00:00"
-  },
-  "b47d64328f00dba47fcc709da6005ee54e63d25e2350fd6d54eaf3602e03bf83": {
-    "symbol": "USDCHF",
-    "timeframe": "M5",
-    "direction": "BUY",
-    "sent_at": "2026-11-19T18:04:28.754049+00:00",
-    "final_time": "2026-11-19 12:55:00+00:00",
-    "trigger_time": "2026-11-19 12:55:00+00:00"
-  },
-  "718c858039d9c5a2ff5075fb244c4bb04c17acb186685bc57005b47dd22cb0cf": {
-    "symbol": "NZDJPY",
-    "timeframe": "M15",
-    "direction": "BUY",
-    "sent_at": "2026-11-19T18:04:28.754049+00:00",
-    "final_time": "2026-11-19 12:00:00+00:00",
-    "trigger_time": "2026-11-19 12:00:00+00:00"
-  },
-  "f0ec1aff2eeb41da1b889951414037ac4ba1194135fdc6818fb8cfbec4531e98": {
-    "symbol": "AUDCAD",
-    "timeframe": "M5",
-    "direction": "BUY",
-    "sent_at": "2026-11-19T18:04:28.754049+00:00",
-    "final_time": "2026-11-19 11:55:00+00:00",
-    "trigger_time": "2026-11-19 11:55:00+00:00"
-  },
-  "f54f34e38c3903025351281522cc1803a167fe411ed5c0be375fbc4b6a42d30e": {
-    "symbol": "EURUSD",
-    "timeframe": "M5",
-    "direction": "BUY",
-    "sent_at": "2026-11-19T18:04:28.754049+00:00",
-    "final_time": "2026-11-19 11:20:00+00:00",
-    "trigger_time": "2026-11-19 11:20:00+00:00"
-  },
-  "316767e835493444d30c81d843e2a634a9c88e97c13f893ab86149d8a968e41e": {
-    "symbol": "EURJPY",
-    "timeframe": "M5",
-    "direction": "BUY",
-    "sent_at": "2026-11-19T18:04:28.754049+00:00",
-    "final_time": "2026-11-19 11:15:00+00:00",
-    "trigger_time": "2026-11-19 11:15:00+00:00"
-  },
-  "9c8fbf96ab1200a168c2a95842c5907dac3f34ae2cd3765a2307bb29c2c1207f": {
-    "symbol": "AUDJPY",
-    "timeframe": "M5",
-    "direction": "BUY",
-    "sent_at": "2026-11-19T18:04:28.754049+00:00",
-    "final_time": "2026-11-19 11:00:00+00:00",
-    "trigger_time": "2026-11-19 11:00:00+00:00"
-  },
-  "b1d05bf7fadf33eefc688b1664a09e99fed64dab873b0f806c12b605949f7183": {
-    "symbol": "EURNZD",
-    "timeframe": "M5",
-    "direction": "SELL",
-    "sent_at": "2026-11-19T18:04:28.754049+00:00",
-    "final_time": "2026-11-19 10:40:00+00:00",
-    "trigger_time": "2026-11-19 10:40:00+00:00"
-  },
-  "1528f4c71922fb956884713fb646e8185a69dc5bf859bfa8d7a31ae95682711d": {
-    "symbol": "EURCAD",
-    "timeframe": "M5",
-    "direction": "BUY",
-    "sent_at": "2026-11-19T18:04:28.754049+00:00",
-    "final_time": "2026-11-19 09:50:00+00:00",
-    "trigger_time": "2026-11-19 09:50:00+00:00"
-  },
-  "01b06f1382662f242333d898f292b02ea748676c4c45002377640205b121e554": {
-    "symbol": "GBPJPY",
-    "timeframe": "M5",
-    "direction": "BUY",
-    "sent_at": "2026-11-19T18:04:28.754049+00:00",
-    "final_time": "2026-11-19 09:20:00+00:00",
-    "trigger_time": "2026-11-19 09:20:00+00:00"
-  },
-  "323e6aa273b9b62694f0f273fa555ed1401157f22c5d3f50da9be28f61d8d283": {
-    "symbol": "EURCHF",
-    "timeframe": "M5",
-    "direction": "BUY",
-    "sent_at": "2026-11-19T08:50:45.150970+00:00",
-    "final_time": "2026-11-19 08:35:00+00:00",
-    "trigger_time": "2026-11-19 08:35:00+00:00"
-  },
-  "58eba6d28a0458f9c354bcb95025e2b805a9f3da9da37d66c3c07ffe65d56142": {
-    "symbol": "GBPAUD",
-    "timeframe": "M5",
-    "direction": "SELL",
-    "sent_at": "2026-11-19T08:50:45.150970+00:00",
-    "final_time": "2026-11-19 08:05:00+00:00",
-    "trigger_time": "2026-11-19 08:05:00+00:00"
-  },
-  "0715689e6ccbee3710f236089d3760632d70a80b34ec8a94b8bc8e4a040fdc55": {
-    "symbol": "AUDCAD",
-    "timeframe": "M5",
-    "direction": "BUY",
-    "sent_at": "2026-11-19T08:50:45.150970+00:00",
-    "final_time": "2026-11-19 08:00:00+00:00",
-    "trigger_time": "2026-11-19 08:00:00+00:00"
-  },
-  "8e41370eabb0441de55766601ac9a868edd29fbdb3066d4321bab28a24acada6": {
-    "symbol": "EURAUD",
-    "timeframe": "M5",
-    "direction": "SELL",
-    "sent_at": "2026-11-19T08:50:45.150970+00:00",
-    "final_time": "2026-11-19 07:55:00+00:00",
-    "trigger_time": "2026-11-19 07:55:00+00:00"
-  },
-  "e125991b4370342ccb83ca4ed143f990ff0c871d5b751d59fbf95cd65f079ef0": {
-    "symbol": "EURNZD",
-    "timeframe": "M5",
-    "direction": "SELL",
-    "sent_at": "2026-11-19T08:50:45.150970+00:00",
-    "final_time": "2026-11-19 07:25:00+00:00",
-    "trigger_time": "2026-11-19 07:25:00+00:00"
-  },
-  "6e78d30ac8178fc9bba5874ad8948a105d5caa2580beeeb147228cff9f238a76": {
-    "symbol": "EURGBP",
-    "timeframe": "M5",
-    "direction": "SELL",
-    "sent_at": "2026-11-19T08:50:45.150970+00:00",
-    "final_time": "2026-11-19 07:10:00+00:00",
-    "trigger_time": "2026-11-19 07:10:00+00:00"
   }
 }
