@@ -1,4 +1,28 @@
 {
+  "9212ce3148ff0a23010500107512a928f965c866a8ff3bbdb89efe5832f01454": {
+    "symbol": "GBPJPY",
+    "timeframe": "M5",
+    "direction": "BUY",
+    "sent_at": "2026-12-18T23:26:59.883522+00:00",
+    "final_time": "2026-12-18 20:50:00+00:00",
+    "trigger_time": "2026-12-18 20:50:00+00:00"
+  },
+  "460825e485c849d054e11fad6902e1387de45c0cda847078f5bf4d4c975ebb8f": {
+    "symbol": "USDCHF",
+    "timeframe": "M5",
+    "direction": "SELL",
+    "sent_at": "2026-12-18T23:26:59.883522+00:00",
+    "final_time": "2026-12-18 20:30:00+00:00",
+    "trigger_time": "2026-12-18 20:30:00+00:00"
+  },
+  "4ab6c0b5c61e5808f2bd1ebf74c7c8c1571e158ad00babb7b30c60b79658740a": {
+    "symbol": "GBPUSD",
+    "timeframe": "M5",
+    "direction": "BUY",
+    "sent_at": "2026-12-18T23:26:59.883522+00:00",
+    "final_time": "2026-12-18 20:15:00+00:00",
+    "trigger_time": "2026-12-18 20:15:00+00:00"
+  },
   "1d719743f3b1a0aefb1d0798253dd1f74e7f1d7f89d450105f6c67465316401d": {
     "symbol": "USDJPY",
     "timeframe": "M5",
@@ -3974,29 +3998,5 @@
     "sent_at": "2026-11-27T22:21:57.068267+00:00",
     "final_time": "2026-11-27 18:35:00+00:00",
     "trigger_time": "2026-11-27 18:35:00+00:00"
-  },
-  "dc4ea2a02526dad03100c1a0a03a58c58188e8a0cd574fe5050da2a6b3aaca64": {
-    "symbol": "AUDCAD",
-    "timeframe": "M15",
-    "direction": "SELL",
-    "sent_at": "2026-11-27T22:21:57.068267+00:00",
-    "final_time": "2026-11-27 18:00:00+00:00",
-    "trigger_time": "2026-11-27 18:00:00+00:00"
-  },
-  "2b8b5cd8ba7a781caa85797948214fa5cc9e93d49b7021db4ee4721361fb6cec": {
-    "symbol": "NZDUSD",
-    "timeframe": "M5",
-    "direction": "SELL",
-    "sent_at": "2026-11-27T22:21:57.068267+00:00",
-    "final_time": "2026-11-27 16:25:00+00:00",
-    "trigger_time": "2026-11-27 16:25:00+00:00"
-  },
-  "c689d4ab4897cbe8782bcc5d9f90396f79c73ba3eb4b672e874b19e930b9858d": {
-    "symbol": "EURNZD",
-    "timeframe": "M5",
-    "direction": "BUY",
-    "sent_at": "2026-11-27T22:21:57.068267+00:00",
-    "final_time": "2026-11-27 16:25:00+00:00",
-    "trigger_time": "2026-11-27 16:25:00+00:00"
   }
 }
