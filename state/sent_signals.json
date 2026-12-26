@@ -1,4 +1,12 @@
 {
+  "e6e4f065b645a86dea9b573ba449c38c6a91f138a80fb19bc970fd3d4ea3035c": {
+    "symbol": "EURNZD",
+    "timeframe": "M15",
+    "direction": "SELL",
+    "sent_at": "2026-12-26T00:38:32.234159+00:00",
+    "final_time": "2026-12-25 22:00:00+00:00",
+    "trigger_time": "2026-12-25 22:00:00+00:00"
+  },
   "f68e06dc31122c0214650f968a1d64524f4353ac7a19f459d26bef846904dcdd": {
     "symbol": "GBPCHF",
     "timeframe": "M5",
@@ -3990,13 +3998,5 @@
     "sent_at": "2026-12-09T07:11:57.410484+00:00",
     "final_time": "2026-12-09 03:35:00+00:00",
     "trigger_time": "2026-12-09 03:35:00+00:00"
-  },
-  "3fa26c56f30b29c5f69a2f0626dea8638ae5a2c1cd2896790f1532a6def4ad31": {
-    "symbol": "GBPUSD",
-    "timeframe": "M5",
-    "direction": "BUY",
-    "sent_at": "2026-12-09T07:11:57.410484+00:00",
-    "final_time": "2026-12-09 03:30:00+00:00",
-    "trigger_time": "2026-12-09 03:30:00+00:00"
   }
 }
